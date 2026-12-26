@@ -4,7 +4,7 @@
 
 > **[Read the English version (README.md)](./README.md)**
 
-> **Disclaimer & Licenza (MIT):** Tutto il materiale è rilasciato sotto [Licenza MIT](./LICENSE) a scopo divulgativo e di test homelab. **Se rompete qualcosa, bruciate una GPU, sciogliete un riser o fate saltare il contatore di casa, sono cazzi vostri.**
+> **Disclaimer & Licenza (MIT):** Tutto il materiale è rilasciato sotto [Licenza MIT](./LICENSE) a scopo divulgativo e di benchmarking in ambito homelab. **Qualora doveste danneggiare una GPU, compromettere un riser o far intervenire il contatore domestico, ogni responsabilità tecnica ed operativa resta esclusivamente a vostro carico.**
 
 ![554B MoE su EPYC 8-canali + Dual 3090](./assets/hero_epyc_554b.jpg)
 

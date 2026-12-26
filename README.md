@@ -4,7 +4,7 @@
 
 > **[Leggi la versione in Italiano (README.it.md)](./README.it.md)**
 
-> **Disclaimer & License (MIT):** Everything here is shared under the [MIT License](./LICENSE) for educational and homelab benchmarking purposes. **If you break something, fry a GPU, melt a riser, or tank your power breaker, that's entirely on you.** (*"Se rompete qualcosa, sono cazzi vostri."*)
+> **Disclaimer & License (MIT):** Everything here is shared under the [MIT License](./LICENSE) for educational and homelab benchmarking purposes. **Should you fry a GPU, melt a riser, or trip your main breaker, all technical and operational liability remains exclusively yours.**
 
 ![554B MoE swallowed by EPYC 8-channel RAM + Dual 3090](./assets/hero_epyc_554b.jpg)
 
