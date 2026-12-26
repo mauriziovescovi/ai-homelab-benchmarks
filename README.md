@@ -74,6 +74,8 @@ On short 4-run bursts (`SC117`, `41.4k` prompt):
 
 ## 3. Maia (`Ryzen 9 9950X + 2× RTX 3060 12 GB`): `NInfer-all` vs `Strata` & Italian Quality
 
+![Dual RTX 3060 juggling IQ4 blocks in Italian](./assets/maia_3060_italian.jpg)
+
 We also compiled `NInfer-all` on Maia (`Zen 5 AVX-512`, `CUDA 13.4`, `sm_86`) and tested **`Qwen4-35B-A3B UD-IQ4_XS` + `BF16` n-gram table + `OpenUncensored` LoRA** at `96K` context (with `maia-llm` still occupying `7.8 GB` on GPU1):
 
 | Setup on Maia (`96K` context) | Prefill `3.6k` | Prefill `18.9k` | Decode (tok/s) | Notes |
@@ -97,3 +99,11 @@ We also compiled `NInfer-all` on Maia (`Zen 5 AVX-512`, `CUDA 13.4`, `sm_86`) an
    - `Qwen4-35B-A3B` `--tensor-parallel` requires `--expert-residency device` (fits in 48 GB VRAM, not 24 GB).
    - `NemoChonk-Nano-95B` and `DeepSeek-V4.1-Flash-1214` support `--devices 0,1 --tensor-parallel --expert-residency host`!
    - `Hy4.1-flash` `220B` requires `--expert-residency device` for `--tensor-parallel`, so on 24 GB cards it runs single-GPU (`--device 0 --expert-residency host`).
+
+---
+
+## AI & Homelabbers Welcome!
+
+This repo is **MIT-licensed** and built as an open playground for homelabbers, GPU tinkerers, and AI coding agents alike:
+- **Humans & AI agents:** feel free to reuse these benchmark setups, scripts, and findings to test your own rigs (`3060`, `3090`, `4090`, `5070 Ti`, `5090`, EPYC, Threadripper, Xeon, or whatever Frankenstein build sits under your desk).
+- **Share your numbers:** open an Issue or Pull Request with your hardware specs, power limits, thermals, and `tok/s`—let's turn this into a fun, real-world collection of homelab benchmarks instead of synthetic lab charts!
